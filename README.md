@@ -47,13 +47,14 @@ I also created charts to compare product-wise and region-wise sales.
 
 Key Findings
 
-Metric| Result
-Total Revenue| ₹4,36,000
-Estimated Profit| ₹87,200
-Total Orders| 10
-Average Sales per Order| ₹43,600
-Top Revenue Product| Laptop
-Top Revenue Region| South
+| Metric | Result |
+|---|---|
+| Total Revenue | ₹4,36,000 |
+| Estimated Profit | ₹87,200 |
+| Total Orders | 10 |
+| Average Sales per Order | ₹43,600 |
+| Top Revenue Product | Laptop |
+| Top Revenue Region | South |
 
 Dashboard
 
@@ -61,7 +62,7 @@ I created a dashboard to present the sales results in a simple and understandabl
 
 It includes KPI cards, product-wise sales analysis, region-wise sales analysis and key business insights.
 
-"Sales Dashboard" (Dashboard_Screenshot.png)
+![Sales Dashboard](Dashboard_Screenshot.png)
 
 What I Learned
 
